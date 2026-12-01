@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.1](https://github.com/kennmasing-zuitt/portfolio/compare/v1.3.0...v1.3.1) (2026-12-01)
+
+
+### Bug Fixes
+
+* update Hiraya card preview and description ([#16](https://github.com/kennmasing-zuitt/portfolio/issues/16)) ([5461db5](https://github.com/kennmasing-zuitt/portfolio/commit/5461db50bdb53e5e24dca0d16948e99ad6398f3b))
+
 ## [1.3.0](https://github.com/kennmasing-zuitt/portfolio/compare/v1.2.1...v1.3.0) (2026-12-01)
 
 
