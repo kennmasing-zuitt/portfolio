@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.0](https://github.com/kennmasing-zuitt/portfolio/compare/v1.3.1...v1.4.0) (2026-12-01)
+
+
+### Features
+
+* add Amplified Hollow event booking card ([#18](https://github.com/kennmasing-zuitt/portfolio/issues/18)) ([27fb3c3](https://github.com/kennmasing-zuitt/portfolio/commit/27fb3c3b3248a2dd6d1e5e0f18c40a27d8b71e90))
+
 ## [1.3.1](https://github.com/kennmasing-zuitt/portfolio/compare/v1.3.0...v1.3.1) (2026-12-01)
 
 
