@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.0](https://github.com/kennmasing-zuitt/portfolio/compare/v1.2.1...v1.3.0) (2026-12-01)
+
+
+### Features
+
+* add Figma design link to the Hiraya card ([#14](https://github.com/kennmasing-zuitt/portfolio/issues/14)) ([d7d97c2](https://github.com/kennmasing-zuitt/portfolio/commit/d7d97c29d6300fd17b0d5073632471b96ef6db79))
+
 ## [1.2.1](https://github.com/kennmasing-zuitt/portfolio/compare/v1.2.0...v1.2.1) (2026-11-24)
 
 
